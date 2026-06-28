@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248083068955",
+    "project_id": "medi-spot",
+    "storage_bucket": "medi-spot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248083068955:android:241aff67fd5a14d4d3e0be",
+        "android_client_info": {
+          "package_name": "com.example.medispot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUBSn1G7bLccNZZwYjtVhGKA7DAT_ibBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

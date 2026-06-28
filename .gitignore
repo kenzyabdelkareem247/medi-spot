@@ -1,0 +1,6 @@
+build/
+.dart_tool/
+.packages
+.env
+android/.gradle/
+ios/Pods/
